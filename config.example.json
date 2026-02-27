@@ -1,0 +1,17 @@
+{
+  "url": "https://pinkpig.hr/",
+  "status_selector": "body",
+  "available_keywords": ["slobodno", "available", "rezerviraj"],
+  "unavailable_keywords": ["nema", "fully booked", "popunjeno"],
+  "check_interval_min_seconds": 70,
+  "check_interval_max_seconds": 140,
+  "page_timeout_seconds": 25,
+  "notify_cooldown_minutes": 20,
+  "telegram": {
+    "bot_token": "123456:telegram-token",
+    "chat_id": "123456789"
+  },
+  "webhook": {
+    "url": "https://ntfy.sh/ime-tvog-kanala"
+  }
+}
